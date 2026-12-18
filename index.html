@@ -1,0 +1,675 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Muse Setups — Free Case Studies &amp; $5 Prompt Packs | BuildwithSaqib</title>
+<meta name="description" content="Real Muse setups Saqib Ali runs himself: free case studies with starter prompts, and locked $5 prompt packs with the exact sequence, data checklist and connections for a portfolio site, booking system and private CRM.">
+<link rel="canonical" href="https://offers.buildwithsaqib.me/">
+<meta property="og:title" content="Real Muse setups. Steal the system.">
+<meta property="og:description" content="Free case studies unlocked. Full prompt packs $5. Portfolio + booking + inquiry + CRM, built by directing Muse.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://offers.buildwithsaqib.me/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#0a1628; --navy-2:#12263f; --navy-3:#060e1a;
+  --gold:#c6a15b; --gold-soft:#e8d5a8; --gold-deep:#7a5514;
+  --ivory:#f5efe2; --paper:#fbf8f1; --ink:#14213a; --mut:#44506a;
+  --line:#e3d9c4; --line-dark:rgba(198,161,91,.38);
+  --card:#ffffff; --radius:18px;
+  --shadow:0 18px 44px rgba(10,22,40,.14);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--paper);line-height:1.6;-webkit-font-smoothing:antialiased}
+img,svg{max-width:100%}
+a{color:var(--gold-deep)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+h1,h2,h3{font-family:"Playfair Display",Georgia,serif;line-height:1.12;margin:0;color:var(--ink)}
+p{margin:0}
+.skip{position:absolute;left:-9999px;top:0;background:var(--gold);color:var(--navy-3);padding:12px 18px;font-weight:700;z-index:99}
+.skip:focus{left:12px;top:12px}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px;border-radius:6px}
+
+/* Nav */
+.nav{position:sticky;top:0;z-index:50;background:rgba(10,22,40,.97);border-bottom:1px solid var(--line-dark);backdrop-filter:blur(10px)}
+.nav-in{display:flex;align-items:center;gap:16px;min-height:64px}
+.brand{display:flex;align-items:center;gap:11px;text-decoration:none;color:#fff;font-weight:800;letter-spacing:-.01em}
+.brand svg{width:38px;height:38px;flex:none}
+.brand small{display:block;font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--gold-soft)}
+.nav-links{margin-left:auto;display:flex;align-items:center;gap:4px}
+.nav-links a{color:#dbe2ef;text-decoration:none;font-size:14.5px;font-weight:600;padding:11px 12px;border-radius:9px;min-height:44px;display:inline-flex;align-items:center}
+.nav-links a:hover{background:rgba(255,255,255,.09);color:#fff}
+.nav-links a.nav-cta{background:linear-gradient(135deg,#d9bc7a,#c6a15b);color:var(--navy-3);font-weight:800}
+.nav-links a.nav-cta:hover{background:linear-gradient(135deg,#e8d5a8,#d9bc7a);color:var(--navy-3)}
+
+/* Hero */
+.hero{background:radial-gradient(circle at 88% 6%,rgba(198,161,91,.26),transparent 36%),linear-gradient(145deg,#0a1628 0%,#142a4a 58%,#0d1e38 100%);color:#fff;padding:64px 0 58px;overflow:hidden}
+.eyebrow{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--gold-soft);margin-bottom:18px}
+.eyebrow::before{content:"";width:36px;height:2px;background:var(--gold)}
+.hero h1{color:#fff;font-size:clamp(40px,6vw,68px);max-width:13ch;letter-spacing:-.015em}
+.hero h1 em{color:var(--gold-soft)}
+.hero .sub{color:#d3dcee;font-size:17.5px;max-width:42rem;margin-top:20px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:52px;padding:13px 24px;border-radius:12px;font-weight:800;font-size:15.5px;text-decoration:none;border:1px solid transparent;cursor:pointer;font-family:inherit;text-align:center}
+.btn-gold{background:linear-gradient(135deg,#d9bc7a,#c6a15b);color:var(--navy-3);border-color:#a8843c}
+.btn-gold:hover{background:linear-gradient(135deg,#e8d5a8,#d9bc7a)}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(232,213,168,.65)}
+.btn-ghost:hover{background:rgba(255,255,255,.08)}
+.btn-navy{background:var(--navy);color:var(--ivory)}
+.btn-navy:hover{background:var(--navy-2)}
+.hero-facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px 26px;margin-top:42px;border-top:1px solid var(--line-dark);padding-top:24px}
+.hero-facts div{color:#eef1f7;font-weight:700;font-size:15px}
+.hero-facts small{display:block;color:var(--gold-soft);font-size:11.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;margin-bottom:4px}
+
+/* How it works */
+.how{background:var(--ivory);border-bottom:1px solid var(--line);padding:34px 0}
+.how-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.how-card{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--gold);border-radius:14px;padding:22px}
+.how-card .tag{display:inline-block;font-size:11.5px;font-weight:800;letter-spacing:.13em;text-transform:uppercase;color:var(--gold-deep);margin-bottom:8px}
+.how-card h3{font-size:21px;margin-bottom:8px}
+.how-card p{color:var(--mut);font-size:15px}
+.how-note{margin-top:18px;color:var(--mut);font-size:14.5px}
+.how-note strong{color:var(--ink)}
+
+/* Sections */
+.sec{padding:64px 0}
+.sec.alt{background:var(--navy);color:#fff}
+.sec-head{max-width:46rem;margin-bottom:30px}
+.kicker{font-size:12px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--gold-deep);margin-bottom:12px}
+.alt .kicker{color:var(--gold-soft)}
+.sec-head h2{font-size:clamp(30px,4vw,44px)}
+.alt .sec-head h2{color:#fff}
+.sec-head .lead{color:var(--mut);font-size:16.5px;margin-top:12px}
+.alt .sec-head .lead{color:#c9d2e2}
+
+/* Filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:0 0 28px}
+.filter-btn{min-height:46px;padding:10px 20px;border-radius:999px;border:1.5px solid var(--gold);background:transparent;color:var(--ink);font:inherit;font-weight:700;font-size:14.5px;cursor:pointer}
+.filter-btn:hover{background:var(--ivory)}
+.filter-btn[aria-pressed="true"]{background:var(--navy);color:var(--gold-soft);border-color:var(--navy)}
+.filter-count{color:var(--mut);font-size:14px;font-weight:600;margin-left:4px}
+[hidden]{display:none!important}
+
+/* Free case studies */
+.case{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);margin-bottom:22px;overflow:hidden}
+.case-head{padding:28px 28px 0}
+.badge{display:inline-flex;align-items:center;gap:7px;font-size:11.5px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;padding:6px 12px;border-radius:999px}
+.badge-free{background:#e7f2e4;color:#215c1e;border:1px solid #b9d8b2}
+.badge-locked{background:var(--navy);color:var(--gold-soft);border:1px solid var(--gold)}
+.badge-soon{background:#f3e7c8;color:#6b4d0e;border:1px solid var(--gold)}
+.case-head h3{font-size:clamp(24px,3vw,32px);margin:14px 0 10px}
+.case-head .problem{color:var(--mut);font-size:16px;max-width:62ch}
+.case-meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.pill{font-size:13px;font-weight:600;color:var(--ink);background:var(--ivory);border:1px solid var(--line);border-radius:999px;padding:6px 12px}
+.case details{border-top:1px solid var(--line);margin-top:24px}
+.case summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:12px;min-height:56px;padding:14px 28px;font-weight:800;color:var(--ink);font-size:15.5px}
+.case summary::-webkit-details-marker{display:none}
+.case summary .chev{margin-left:auto;color:var(--gold-deep);font-size:20px;transition:transform .2s}
+.case details[open ] summary .chev{transform:rotate(180deg)}
+.case-body{padding:4px 28px 30px}
+.case-body h4{font-size:13px;font-weight:800;letter-spacing:.13em;text-transform:uppercase;color:var(--gold-deep);margin:24px 0 10px}
+.case-body p,.case-body li{color:var(--mut);font-size:15.5px}
+.case-body ul{margin:0;padding-left:20px}
+.case-body li{margin-bottom:6px}
+.flow{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:6px}
+.flow span{background:var(--navy);color:var(--ivory);font-size:13.5px;font-weight:700;border-radius:9px;padding:8px 13px}
+.flow i{color:var(--gold-deep);font-style:normal;font-weight:800}
+
+/* Prompt blocks */
+.prompt{margin-top:14px;border:1px solid var(--navy);border-radius:14px;overflow:hidden}
+.prompt-bar{display:flex;align-items:center;gap:12px;background:var(--navy-2);color:var(--gold-soft);padding:10px 14px 10px 18px;font-size:13px;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
+.copy-btn{margin-left:auto;min-height:44px;padding:9px 18px;border-radius:9px;border:1px solid var(--gold);background:transparent;color:var(--gold-soft);font:inherit;font-size:13.5px;font-weight:800;letter-spacing:0;text-transform:none;cursor:pointer}
+.copy-btn:hover{background:rgba(198,161,91,.18)}
+.copy-btn.copied{background:var(--gold);color:var(--navy-3)}
+.prompt pre{margin:0;background:var(--navy-3);color:#e8eef8;font-family:"JetBrains Mono",ui-monospace,Menlo,monospace;font-size:13.5px;line-height:1.65;padding:20px;white-space:pre-wrap;overflow-wrap:anywhere}
+
+/* Locked catalog */
+.catalog{background:linear-gradient(180deg,var(--paper),var(--ivory));border-top:1px solid var(--line)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.offer{background:var(--navy);color:#fff;border:1px solid var(--line-dark);border-radius:var(--radius);padding:28px;display:flex;flex-direction:column;box-shadow:var(--shadow);position:relative;overflow:hidden}
+.offer::before{content:"";position:absolute;inset:0 0 auto 0;height:4px;background:linear-gradient(90deg,var(--gold),var(--gold-soft),var(--gold))}
+.offer.soon{background:var(--card);color:var(--ink);border-color:var(--line)}
+.offer h3{color:#fff;font-size:26px;margin:16px 0 10px}
+.offer.soon h3{color:var(--ink)}
+.offer .what{color:#c9d2e2;font-size:15.5px}
+.offer.soon .what{color:var(--mut)}
+.offer h4{font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-soft);margin:22px 0 10px}
+.offer.soon h4{color:var(--gold-deep)}
+.inside{margin:0;padding-left:19px;color:#dbe2ef;font-size:14.5px}
+.offer.soon .inside{color:var(--mut)}
+.inside li{margin-bottom:5px}
+.inside .teaser{filter:blur(3.5px);user-select:none}
+.swatches{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:6px}
+.swatch{border:1px solid var(--line-dark);border-radius:11px;padding:10px;font-size:12px;font-weight:700;color:#eef1f7}
+.swatch .dots{display:flex;gap:5px;margin-bottom:7px}
+.swatch .dots i{width:16px;height:16px;border-radius:50%;border:1px solid rgba(255,255,255,.45)}
+.offer-foot{margin-top:auto;padding-top:24px}
+.price-row{display:flex;align-items:baseline;gap:12px;margin-bottom:14px}
+.price{font-family:"Playfair Display",Georgia,serif;font-size:40px;font-weight:700;color:#fff}
+.offer.soon .price{color:var(--ink)}
+.price-note{color:#aeb9cf;font-size:13.5px}
+.offer.soon .price-note{color:var(--mut)}
+.offer .btn{width:100%}
+.micro{font-size:13px;color:#aeb9cf;margin-top:11px;text-align:center}
+.offer.soon .micro{color:var(--mut)}
+
+/* Checklist */
+.check-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.check-card{background:rgba(255,255,255,.05);border:1px solid var(--line-dark);border-radius:var(--radius);padding:28px}
+.check-card h3{color:#fff;font-size:23px;margin-bottom:14px}
+.check-card ul{margin:0;padding-left:20px;color:#c9d2e2;font-size:15px}
+.check-card li{margin-bottom:8px}
+.check-card strong{color:var(--gold-soft)}
+.privacy{margin-top:22px;border:1px solid var(--gold);border-radius:14px;padding:20px 24px;color:#e8eef8;font-size:15px;background:rgba(198,161,91,.1)}
+.privacy strong{color:var(--gold-soft)}
+
+/* FAQ */
+.faq-list{max-width:52rem}
+.faq-list details{background:var(--card);border:1px solid var(--line);border-radius:14px;margin-bottom:12px}
+.faq-list summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:12px;min-height:56px;padding:15px 22px;font-weight:800;font-size:16px}
+.faq-list summary::-webkit-details-marker{display:none}
+.faq-list summary .chev{margin-left:auto;color:var(--gold-deep);font-size:20px;transition:transform .2s}
+.faq-list details[open ] summary .chev{transform:rotate(180deg)}
+.faq-list .a{padding:0 22px 22px;color:var(--mut);font-size:15.5px}
+
+/* Footer */
+footer{background:var(--navy-3);color:#c9d2e2;padding:52px 0 calc(52px + env(safe-area-inset-bottom,0px))}
+.foot-grid{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:34px}
+.foot-name{color:#fff;font-weight:800;font-size:21px;margin-bottom:10px}
+.foot-name b{color:var(--gold-soft)}
+footer p{font-size:14.5px;max-width:44rem}
+.foot-links{display:flex;flex-direction:column;gap:2px}
+.foot-links a{color:#dbe2ef;text-decoration:none;font-weight:600;min-height:44px;display:inline-flex;align-items:center}
+.foot-links a:hover{color:var(--gold-soft)}
+.foot-legal{border-top:1px solid var(--line-dark);margin-top:36px;padding-top:20px;font-size:13px;color:#93a2bd}
+
+@media (max-width:900px){
+  .how-grid,.check-grid{grid-template-columns:minmax(0,1fr)}
+  .grid{grid-template-columns:minmax(0,1fr)}
+  .hero-facts{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .foot-grid{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:640px){
+  .nav-links a:not(.nav-cta){display:none}
+  .hero{padding:44px 0 46px}
+  .hero-actions .btn{flex:1 1 100%}
+  .sec{padding:46px 0}
+  .case-head{padding:24px 20px 0}
+  .case summary{padding:14px 20px}
+  .case-body{padding:4px 20px 26px}
+  .offer,.check-card{padding:24px 20px}
+  .swatches{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .filter-btn{flex:1 1 auto}
+  .prompt pre{font-size:12.5px;padding:16px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .case summary .chev,.faq-list summary .chev{transition:none}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="#top" aria-label="BuildwithSaqib Muse Setups — home">
+      <svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><rect width="64" height="64" rx="14" fill="#0a1628"/><rect x="1.5" y="1.5" width="61" height="61" rx="13" fill="none" stroke="#c6a15b" stroke-opacity=".55" stroke-width="2"/><path d="M44 17H27a8.5 8.5 0 0 0 0 17h10a8.5 8.5 0 0 1 0 17H20" fill="none" stroke="#c6a15b" stroke-width="5" stroke-linecap="round"/><circle cx="44" cy="17" r="4.5" fill="#f5efe2"/><circle cx="32" cy="32" r="4" fill="#e8d5a8"/><circle cx="20" cy="51" r="4.5" fill="#f5efe2"/></svg>
+      <span>buildwith<b>saqib</b><small>Muse Setups</small></span>
+    </a>
+    <nav class="nav-links" aria-label="Offers">
+      <a href="#free">Free case studies</a>
+      <a href="#locked">Locked setups</a>
+      <a href="#checklist">Checklist</a>
+      <a href="https://www.buildwithsaqib.me">Main site</a>
+      <a class="nav-cta" href="#locked">Unlock — $5</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap">
+      <p class="eyebrow">offers.buildwithsaqib.me · Vienna</p>
+      <h1>Real Muse setups. <em>Steal the system.</em></h1>
+      <p class="sub">These are setups I actually run — my portfolio, booking, inquiry pipeline and private CRM were built by directing Muse, not by hiring an agency. Read the free case studies, copy the starter prompts, and unlock the full $5 prompt packs when you want the exact sequence, data checklist and connections.</p>
+      <div class="hero-actions">
+        <a class="btn btn-gold" href="#free">Browse free case studies</a>
+        <a class="btn btn-ghost" href="#locked">Unlock a setup — $5</a>
+      </div>
+      <div class="hero-facts">
+        <div><small>Free</small>3 unlocked case studies</div>
+        <div><small>Locked</small>$5 prompt packs</div>
+        <div><small>Inside</small>Exact prompts, in order</div>
+        <div><small>You bring</small>Muse + your real data</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="how" aria-labelledby="how-title">
+    <div class="wrap">
+      <h2 id="how-title" style="position:absolute;left:-9999px">How it works</h2>
+      <div class="how-grid">
+        <article class="how-card">
+          <span class="tag">Free · Unlocked</span>
+          <h3>Read the case study</h3>
+          <p>The problem, the system built, the tools connected — plus 1–2 copy-paste starter prompts you can use today, no email required.</p>
+        </article>
+        <article class="how-card">
+          <span class="tag">Locked · $5</span>
+          <h3>Unlock the full pack</h3>
+          <p>Instant-download prompt pack: the complete prompt sequence, data checklist, connection order, themes and fix prompts. One payment, yours to reuse.</p>
+        </article>
+        <article class="how-card">
+          <span class="tag">You need</span>
+          <h3>Muse + your accounts</h3>
+          <p>Your CV and real work, plus free Google, GitHub and Vercel accounts. Muse writes and deploys the code; you approve on your phone.</p>
+        </article>
+      </div>
+      <p class="how-note"><strong>Honest limits:</strong> prompts plus your data — results depend on both. No income, job or client guarantees, no invented numbers, no fake testimonials. That rule is built into every prompt.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="catalog" aria-labelledby="catalog-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">The catalog</p>
+        <h2 id="catalog-title">Free to read. $5 to unlock the system.</h2>
+        <p class="lead">Filter the setups. Free case studies open right here on the page; locked packs contain the exact prompts behind them.</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="Filter setups">
+        <button class="filter-btn" type="button" data-filter="all" aria-pressed="true">All setups</button>
+        <button class="filter-btn" type="button" data-filter="free" aria-pressed="false">Free</button>
+        <button class="filter-btn" type="button" data-filter="locked" aria-pressed="false">Locked $5</button>
+        <button class="filter-btn" type="button" data-filter="production" aria-pressed="false">In production</button>
+        <span class="filter-count" id="filter-count" aria-live="polite"></span>
+      </div>
+
+      <div id="free">
+        <article class="case" data-cat="free" id="case-portfolio-crm">
+          <div class="case-head">
+            <span class="badge badge-free">● Free · Unlocked case study</span>
+            <h3>Portfolio + CRM in one evening</h3>
+            <p class="problem"><strong>The problem:</strong> a CV alone doesn't show systems work, and inquiries, calls and follow-ups were scattered across inboxes. I needed a premium portfolio that books calls itself — and a private CRM behind it that only I can open.</p>
+            <div class="case-meta"><span class="pill">Muse</span><span class="pill">GitHub</span><span class="pill">Vercel</span><span class="pill">Google Calendar / Forms / Sheets</span><span class="pill">Custom domain + hello@ email</span></div>
+          </div>
+          <details open>
+            <summary>Read the case study + free starter prompts <span class="chev" aria-hidden="true">▾</span></summary>
+            <div class="case-body">
+              <h4>The system built</h4>
+              <div class="flow"><span>Visitor</span><i>→</i><span>Portfolio site</span><i>→</i><span>Book / Inquire</span><i>→</i><span>Meet + Sheet</span><i>→</i><span>Private CRM</span></div>
+              <ul style="margin-top:16px">
+                <li>One-page portfolio: hero, services, four codenamed case studies, experience, own projects, work-with-me, FAQ, legal pages — zero placeholders.</li>
+                <li>Custom booking popup: weekend slots, auto Google Meet link, confirmation + reminders, token reschedule/cancel.</li>
+                <li>Custom inquiry form (not a raw Google Form) storing every inquiry in a Sheet I own.</li>
+                <li>Private CRM on its own subdomain, sign-in restricted to me: Dashboard, Contacts, Calendar, Kanban Pipeline, Workflows + Tasks, mobile-first.</li>
+                <li>GitHub repos with Vercel auto-deploy on push, custom domain, hello@ email forwarding.</li>
+              </ul>
+              <h4>Free starter prompt 1 — the intake brief</h4>
+              <div class="prompt">
+                <div class="prompt-bar"><span>Prompt 1 · Intake</span><button class="copy-btn" type="button" data-copy="prompt-intake">Copy prompt</button></div>
+                <pre id="prompt-intake">Build my portfolio site + private CRM with me. First, read what I give you and ask me numbered questions about anything missing — do not build on assumptions.
+
+My data:
+- Name: [YOUR NAME] · City / timezone: [CITY, TIMEZONE]
+- Role I want: [TARGET ROLE] · Current role: [CURRENT ROLE]
+- CV: [PASTE OR ATTACH] · LinkedIn: [URL]
+- Case studies (client names hidden, use codenames): [3-4 PROJECTS: problem, what I built, tools, what changed — real facts only]
+- Services I offer: [LIST] · Booking hours: [DAYS + TIMES + TIMEZONE]
+- Legal facts for Impressum/privacy: [NAME, CITY, COUNTRY, PUBLIC EMAIL]
+
+Rules: no invented numbers, results, logos or testimonials. No placeholders anywhere. Never publish my date of birth, home address or phone. Show me a preview before anything goes live.</pre>
+              </div>
+              <h4>Free starter prompt 2 — the build rules</h4>
+              <div class="prompt">
+                <div class="prompt-bar"><span>Prompt 2 · Build rules</span><button class="copy-btn" type="button" data-copy="prompt-build">Copy prompt</button></div>
+                <pre id="prompt-build">Now build it, in this order, verifying each step live before moving on:
+1. Portfolio site — mobile-first at 390px, premium theme, WCAG contrast (never pale text on light backgrounds, in light or dark mode).
+2. Booking popup — my hours only, auto Google Meet link, confirmation email, 24h + 1h reminders, reschedule/cancel link.
+3. Inquiry form — custom-styled on the site, storing to my Google Sheet with email notification.
+4. Private CRM — sign-in restricted to my account only: Dashboard, Contacts, Calendar, Kanban pipeline, Tasks. Usable one-handed on my phone.
+5. Deploy — GitHub repo + Vercel auto-deploy, custom domain, hello@ email.
+6. Legal pages from my facts, then test the full visitor journey end to end and show me proof, not promises.</pre>
+              </div>
+              <p style="margin-top:18px">The full 16-prompt sequence — including theme, domain, QA and fix prompts — is in the locked pack below.</p>
+            </div>
+          </details>
+        </article>
+
+        <article class="case" data-cat="free" id="case-booking">
+          <div class="case-head">
+            <span class="badge badge-free">● Free · Unlocked case study</span>
+            <h3>The weekend booking system</h3>
+            <p class="problem"><strong>The problem:</strong> “Book a call” usually means email ping-pong or a generic calendar link that looks nothing like your site. I take calls Saturdays and Sundays, 11:00–16:00 Vienna time — and wanted booking to run itself.</p>
+            <div class="case-meta"><span class="pill">Google Calendar</span><span class="pill">Google Meet</span><span class="pill">Apps Script</span><span class="pill">Gmail reminders</span><span class="pill">Sheets log</span></div>
+          </div>
+          <details>
+            <summary>Read the case study + free starter prompt <span class="chev" aria-hidden="true">▾</span></summary>
+            <div class="case-body">
+              <h4>The system built</h4>
+              <div class="flow"><span>Pick a slot</span><i>→</i><span>Calendar event + Meet</span><i>→</i><span>Confirmation email</span><i>→</i><span>Reminders</span><i>→</i><span>Reschedule / cancel</span></div>
+              <ul style="margin-top:16px">
+                <li>Popup on the site showing the next four weekends, real availability from my calendar, visitor's local time shown once a slot is picked.</li>
+                <li>30-minute slots, double-booking prevented, every booking logged to a Sheet.</li>
+                <li>Confirmation to guest and owner with a personal token link — reschedule or cancel without an account, treated like a password.</li>
+                <li>Automatic reminders 24 hours and 1 hour before, plus a follow-up after the call.</li>
+                <li>Tested end to end: book → Meet link → Sheet row → emails → reschedule → cancel.</li>
+              </ul>
+              <h4>Free starter prompt — booking system</h4>
+              <div class="prompt">
+                <div class="prompt-bar"><span>Prompt · Booking</span><button class="copy-btn" type="button" data-copy="prompt-booking">Copy prompt</button></div>
+                <pre id="prompt-booking">Add a custom booking popup to my site, connected to my Google Calendar:
+- My hours: [DAYS, START–END, TIMEZONE], [30]-minute slots, show the next [4] weeks of real availability. Cross out booked times; prevent double-booking.
+- On booking: create the calendar event with an auto Google Meet link, log it to a Google Sheet, and email the guest + me a confirmation with a personal reschedule/cancel link (token-based, no account needed).
+- Send reminders 24 hours and 1 hour before, and a short follow-up after.
+- Show the visitor their local time once they pick a slot. Mobile-first, readable contrast while selecting and submitting.
+- Then test it end to end with a labelled test booking and show me: the event, the Meet link, the Sheet row and both emails. Delete the test booking after.</pre>
+              </div>
+            </div>
+          </details>
+        </article>
+
+        <article class="case" data-cat="free" id="case-pipeline">
+          <div class="case-head">
+            <span class="badge badge-free">● Free · Unlocked case study</span>
+            <h3>Inquiry → CRM pipeline</h3>
+            <p class="problem"><strong>The problem:</strong> inquiries that land in a random inbox get answered late or lost. Every inquiry and booked call needed one pipeline I can run from my phone: new → contacted → call booked → proposal → won/lost.</p>
+            <div class="case-meta"><span class="pill">Custom form</span><span class="pill">Google Forms / Sheets</span><span class="pill">Kanban CRM</span><span class="pill">Daily refresh</span></div>
+          </div>
+          <details>
+            <summary>Read the case study + free starter prompt <span class="chev" aria-hidden="true">▾</span></summary>
+            <div class="case-body">
+              <h4>The system built</h4>
+              <div class="flow"><span>Inquiry form</span><i>→</i><span>Sheet I own</span><i>→</i><span>CRM contact card</span><i>→</i><span>Kanban stage</span><i>→</i><span>Follow-up task</span></div>
+              <ul style="margin-top:16px">
+                <li>Custom-styled inquiry form on the site — name, email, company, interest, need, timeline, budget — posting into my Google account, not a third-party CRM.</li>
+                <li>Booked calls and inquiries appear as contact cards in one private CRM with notes, search and filters.</li>
+                <li>Drag-or-tap stage moves on mobile; a daily refresh pulls new inquiries and calls without wiping my stage moves or notes.</li>
+                <li>Workflow rules turn events into tasks (e.g. new inquiry → reply task), with a dry-run preview before anything sends.</li>
+              </ul>
+              <h4>Free starter prompt — inquiry pipeline</h4>
+              <div class="prompt">
+                <div class="prompt-bar"><span>Prompt · Pipeline</span><button class="copy-btn" type="button" data-copy="prompt-pipeline">Copy prompt</button></div>
+                <pre id="prompt-pipeline">Build my inquiry-to-CRM pipeline:
+1. A custom-styled inquiry form on my site (name, email, company optional, what they're interested in, what they need, timeline + budget optional) that stores every submission in a Google Sheet in my account and notifies me by email. Validate fields, show a clear success state, readable contrast in light and dark mode.
+2. A private CRM (my sign-in only) reading that Sheet plus my booked calls: contact cards with full details and notes, Kanban stages [New inquiry → Contacted → Call booked → Proposal / interview → Won → Lost], drag and tap-to-move on mobile, search + filters.
+3. A daily refresh that adds new inquiries/calls but preserves my stage moves and notes.
+4. Test with a labelled test inquiry and show me it landing in the Sheet and the CRM. Clean up the test data after.</pre>
+              </div>
+            </div>
+          </details>
+        </article>
+      </div>
+
+      <div id="locked" style="margin-top:44px">
+        <div class="sec-head">
+          <p class="kicker">Locked setups</p>
+          <h2>Unlock the exact prompts — $5</h2>
+          <p class="lead">The free case studies show what was built. The packs give you every prompt, in order, with the checklists and guardrails — so Muse builds yours, not a copy of mine.</p>
+        </div>
+        <div class="grid">
+          <article class="offer" data-cat="locked">
+            <span><span class="badge badge-locked">🔒 Locked · Available now</span></span>
+            <h3>Full Portfolio + CRM Prompt Pack</h3>
+            <p class="what">The complete sequence behind buildwithsaqib.me + its private CRM: site, booking, inquiry, CRM, deploy, domain, legal, QA, launch.</p>
+            <h4>What's inside</h4>
+            <ul class="inside">
+              <li><strong>16 copy-paste prompts</strong> with [BRACKETS] to fill</li>
+              <li>Data + connections checklist, in order</li>
+              <li>All 6 themes (below) with build + recolour prompts</li>
+              <li class="teaser" aria-hidden="true">Fix prompts: visibility, mobile, preview-only…</li>
+              <li class="teaser" aria-hidden="true">Troubleshooting table + weekly review prompt…</li>
+            </ul>
+            <div class="offer-foot">
+              <div class="price-row"><span class="price">$5</span><span class="price-note">USD · one payment<br>instant download</span></div>
+              <a class="btn btn-gold" href="mailto:hello@buildwithsaqib.me?subject=Unlock%20Full%20Portfolio%20%2B%20CRM%20Prompt%20Pack%20($5)">Unlock the pack — $5</a>
+              <p class="micro">Email to get checkout + pack — Gumroad checkout opening.</p>
+            </div>
+          </article>
+
+          <article class="offer" data-cat="locked">
+            <span><span class="badge badge-locked">🔒 Locked · Included in full pack</span></span>
+            <h3>Theme Packs — 6 looks, one system</h3>
+            <p class="what">Same booking + CRM system, six completely different faces. Each theme: palette, fonts, layout/motion rules, hero formula, contrast notes, one full build prompt + one recolour prompt.</p>
+            <h4>The six themes</h4>
+            <div class="swatches">
+              <div class="swatch"><span class="dots"><i style="background:#0a1628"></i><i style="background:#c6a15b"></i><i style="background:#f5efe2"></i></span>Premium Navy+Gold</div>
+              <div class="swatch"><span class="dots"><i style="background:#ffffff"></i><i style="background:#14213a"></i><i style="background:#2563eb"></i></span>Minimal Recruiter</div>
+              <div class="swatch"><span class="dots"><i style="background:#0d1117"></i><i style="background:#3fb950"></i><i style="background:#58a6ff"></i></span>Dark Developer</div>
+              <div class="swatch"><span class="dots"><i style="background:#faf6ef"></i><i style="background:#6b466e"></i><i style="background:#c6a15b"></i></span>Editorial Paper</div>
+              <div class="swatch"><span class="dots"><i style="background:#000000"></i><i style="background:#ffffff"></i><i style="background:#c6f135"></i></span>Creator Bold</div>
+              <div class="swatch"><span class="dots"><i style="background:#123332"></i><i style="background:#b08d57"></i><i style="background:#ece5d8"></i></span>Luxury Consultant</div>
+            </div>
+            <div class="offer-foot">
+              <div class="price-row"><span class="price">$5</span><span class="price-note">USD · all 6 themes<br>inside the full pack</span></div>
+              <a class="btn btn-gold" href="mailto:hello@buildwithsaqib.me?subject=Unlock%20Theme%20Packs%20(6%20themes)%20($5)">Unlock the themes — $5</a>
+              <p class="micro">Email to get checkout + pack — Gumroad checkout opening.</p>
+            </div>
+          </article>
+
+          <article class="offer" data-cat="locked">
+            <span><span class="badge badge-locked">🔒 Locked · Available now</span></span>
+            <h3>Daily Inbox Cleanup System</h3>
+            <p class="what">The keep/remove rules I run every morning: personal mail, invoices and the alerts you chose stay; promos get trashed and unsubscribed where possible — ambiguous mail is asked about, never deleted.</p>
+            <h4>What's inside</h4>
+            <ul class="inside">
+              <li>Keep/remove rule template for your inbox</li>
+              <li class="teaser" aria-hidden="true">Unsubscribe + daily-run setup prompts…</li>
+              <li class="teaser" aria-hidden="true">Ambiguous-mail handling + weekly audit…</li>
+            </ul>
+            <div class="offer-foot">
+              <div class="price-row"><span class="price">$5</span><span class="price-note">USD · one payment<br>instant download</span></div>
+              <a class="btn btn-gold" href="mailto:hello@buildwithsaqib.me?subject=Unlock%20Daily%20Inbox%20Cleanup%20System%20($5)">Unlock the pack — $5</a>
+              <p class="micro">Email to get checkout + pack — Gumroad checkout opening.</p>
+            </div>
+          </article>
+
+          <article class="offer" data-cat="locked">
+            <span><span class="badge badge-locked">🔒 Locked · Available now</span></span>
+            <h3>Job Search System</h3>
+            <p class="what">Filtered roles only (location, language, hours), CV tailoring per role, application tracking with confirmations logged — the system behind my Vienna applications.</p>
+            <h4>What's inside</h4>
+            <ul class="inside">
+              <li>Role-filter + shortlist prompts</li>
+              <li class="teaser" aria-hidden="true">CV/cover-note tailoring sequence…</li>
+              <li class="teaser" aria-hidden="true">Application tracker + follow-up rules…</li>
+            </ul>
+            <div class="offer-foot">
+              <div class="price-row"><span class="price">$5</span><span class="price-note">USD · one payment<br>instant download</span></div>
+              <a class="btn btn-gold" href="mailto:hello@buildwithsaqib.me?subject=Unlock%20Job%20Search%20System%20($5)">Unlock the pack — $5</a>
+              <p class="micro">Email to get checkout + pack — Gumroad checkout opening.</p>
+            </div>
+          </article>
+
+          <article class="offer" data-cat="locked">
+            <span><span class="badge badge-locked">🔒 Locked · Available now</span></span>
+            <h3>Morning Briefing System</h3>
+            <p class="what">A 09:00 brief that earns its place: today's calendar, important email only, fitting opportunities, project numbers — and silence when nothing is new.</p>
+            <h4>What's inside</h4>
+            <ul class="inside">
+              <li>Briefing prompt + schedule setup</li>
+              <li class="teaser" aria-hidden="true">Noise rules: what never makes the brief…</li>
+              <li class="teaser" aria-hidden="true">One-decision-at-a-time follow-ups…</li>
+            </ul>
+            <div class="offer-foot">
+              <div class="price-row"><span class="price">$5</span><span class="price-note">USD · one payment<br>instant download</span></div>
+              <a class="btn btn-gold" href="mailto:hello@buildwithsaqib.me?subject=Unlock%20Morning%20Briefing%20System%20($5)">Unlock the pack — $5</a>
+              <p class="micro">Email to get checkout + pack — Gumroad checkout opening.</p>
+            </div>
+          </article>
+
+          <article class="offer soon" data-cat="production">
+            <span><span class="badge badge-soon">🔒 Locked — pack in production</span></span>
+            <h3>Marketplace Hunt Assistant</h3>
+            <p class="what">Search rules (last-week listings, radius, budget), haggling boundaries agreed up front, and scheduled reply checks — Muse negotiates, you approve any price or pickup.</p>
+            <h4>Planned inside</h4>
+            <ul class="inside">
+              <li>Hunt brief + boundary-setting prompts</li>
+              <li class="teaser" aria-hidden="true">Seller message + haggle templates…</li>
+              <li class="teaser" aria-hidden="true">Reply-check cadence + decision prompts…</li>
+            </ul>
+            <div class="offer-foot">
+              <div class="price-row"><span class="price">$5</span><span class="price-note">USD · at launch</span></div>
+              <a class="btn btn-navy" href="mailto:hello@buildwithsaqib.me?subject=Waitlist%3A%20Marketplace%20Hunt%20Assistant">Join the waitlist</a>
+              <p class="micro">One email when it unlocks. No newsletter.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec alt" id="checklist" aria-labelledby="checklist-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">Before you prompt</p>
+        <h2 id="checklist-title">Data + connections checklist</h2>
+        <p class="lead">Every pack starts here. Prepare the data once, connect accounts in this order, then prompt — one step at a time, checking on your phone.</p>
+      </div>
+      <div class="check-grid">
+        <article class="check-card">
+          <h3>Prepare your data</h3>
+          <ul>
+            <li><strong>CV</strong> (PDF or text) + <strong>LinkedIn URL</strong> — your real roles, dates and skills.</li>
+            <li><strong>3–4 case studies</strong> with codenames: problem, what you built, tools, what changed. Real facts only.</li>
+            <li><strong>Services + target role</strong>, city and timezone, languages you honestly work in.</li>
+            <li><strong>Booking hours</strong> (days, times, timezone) and what calls are for.</li>
+            <li><strong>Legal facts:</strong> name, city, country, public email for Impressum/privacy pages.</li>
+            <li><strong>Domain ideas</strong> — 2–3 names you'd be happy to own.</li>
+          </ul>
+        </article>
+        <article class="check-card">
+          <h3>Connect, in order</h3>
+          <ul>
+            <li><strong>Muse</strong> — the packs are written for Muse's connectors and working style.</li>
+            <li><strong>Google:</strong> Gmail, Calendar, Forms, Sheets, Docs — booking, inquiry storage, reminders.</li>
+            <li><strong>GitHub</strong> — select the repositories Muse may access; your code, your account.</li>
+            <li><strong>Vercel</strong> — hosting with auto-deploy on push (free tier covered the reference build).</li>
+            <li><strong>Domain registrar</strong> — students may get a free first year via the GitHub Student Pack; check current terms.</li>
+            <li><strong>Optional:</strong> LinkedIn, payment provider for selling your own packs later.</li>
+          </ul>
+        </article>
+      </div>
+      <p class="privacy"><strong>Privacy rules, non-negotiable:</strong> never paste passwords into chat — use official sign-in/connector flows. Never publish your date of birth, home address or phone. Client names stay hidden behind codenames. The prompts enforce all three.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">Questions</p>
+        <h2 id="faq-title">Straight answers</h2>
+      </div>
+      <div class="faq-list">
+        <details>
+          <summary>Do I need Muse specifically? <span class="chev" aria-hidden="true">▾</span></summary>
+          <p class="a">Yes. The prompts assume Muse's connectors (Google, GitHub) and working style — preview before live, verify end to end, fix on your word. They may inspire builds elsewhere, but they're written and sequenced for Muse.</p>
+        </details>
+        <details>
+          <summary>Do I need to know how to code? <span class="chev" aria-hidden="true">▾</span></summary>
+          <p class="a">No. You prepare data, connect accounts through official sign-in flows, paste prompts, and judge results on your phone. Muse writes and deploys the code. You do need to follow a checklist and say “this looks wrong, fix it” — fix prompts are included.</p>
+        </details>
+        <details>
+          <summary>What else will I pay for? <span class="chev" aria-hidden="true">▾</span></summary>
+          <p class="a">Free tiers of Google, GitHub and Vercel covered the reference build. A custom domain is optional — students may get the first year free via the GitHub Student Pack. Free tiers and offers change; the checklist tells you what to check when you sign up. Pack prices are USD, plus VAT where applicable at checkout.</p>
+        </details>
+        <details>
+          <summary>Refunds? <span class="chev" aria-hidden="true">▾</span></summary>
+          <p class="a">These are instantly downloadable digital products, so refunds aren't automatic — but if a pack is genuinely not as described, or you bought by mistake and haven't used it, email <a href="mailto:hello@buildwithsaqib.me">hello@buildwithsaqib.me</a> within 14 days and I'll sort it out fairly. “It didn't get me a job/client” isn't a refund reason; no such outcome is promised anywhere here.</p>
+        </details>
+        <details>
+          <summary>Can you just build it for me? <span class="chev" aria-hidden="true">▾</span></summary>
+          <p class="a">Yes — that's the done-for-you route. Book a weekend call on the <a href="https://www.buildwithsaqib.me/#book">main site</a> and we'll scope your system: CRM, funnels, automation, or this exact portfolio + CRM setup built for you.</p>
+        </details>
+        <details>
+          <summary>When do the “in production” packs unlock? <span class="chev" aria-hidden="true">▾</span></summary>
+          <p class="a">Each one is a system I already run; I'm turning them into packs one at a time, properly tested. Join a waitlist and you'll get exactly one email when that pack unlocks — no newsletter, no spam.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <p class="foot-name">buildwith<b>saqib</b>.me — Muse Setups</p>
+        <p>Saqib Ali · Vienna, Austria. Systems Architect &amp; Automation Engineer. These setups are the systems behind my own portfolio, booking, CRM and daily operations — documented so you can build yours with Muse.</p>
+      </div>
+      <nav class="foot-links" aria-label="Footer">
+        <a href="https://www.buildwithsaqib.me">Main site — portfolio &amp; booking</a>
+        <a href="#free">Free case studies</a>
+        <a href="#locked">Locked setups — $5</a>
+        <a href="mailto:hello@buildwithsaqib.me">hello@buildwithsaqib.me</a>
+      </nav>
+    </div>
+    <p class="foot-legal">Prices in USD, plus VAT where applicable at checkout. Prompt packs are digital downloads for your own use — please don't resell or redistribute them. Results depend on your data and accounts; no income, job or client outcomes are guaranteed. Product names mentioned (Muse, Google, GitHub, Vercel, Gumroad) belong to their owners; mentioning them doesn't imply endorsement.</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  "use strict";
+  /* Copy buttons */
+  function fallbackCopy(text){
+    var ta=document.createElement("textarea");
+    ta.value=text; ta.setAttribute("readonly","");
+    ta.style.position="fixed"; ta.style.opacity="0";
+    document.body.appendChild(ta); ta.select();
+    var ok=false;
+    try{ ok=document.execCommand("copy"); }catch(e){ ok=false; }
+    document.body.removeChild(ta);
+    return ok;
+  }
+  document.querySelectorAll("[data-copy]").forEach(function(btn){
+    btn.addEventListener("click",function(){
+      var el=document.getElementById(btn.getAttribute("data-copy"));
+      if(!el){ return; }
+      var text=el.textContent.trim();
+      function done(){
+        var original=btn.textContent;
+        btn.textContent="Copied ✓";
+        btn.classList.add("copied");
+        setTimeout(function(){ btn.textContent=original; btn.classList.remove("copied"); },2000);
+      }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(done,function(){
+          if(fallbackCopy(text)){ done(); }
+        });
+      }else if(fallbackCopy(text)){ done(); }
+    });
+  });
+
+  /* Catalog filter */
+  var buttons=document.querySelectorAll(".filter-btn");
+  var items=document.querySelectorAll("[data-cat]");
+  var count=document.getElementById("filter-count");
+  function applyFilter(filter){
+    var visible=0;
+    items.forEach(function(item){
+      var show=(filter==="all" || item.getAttribute("data-cat")===filter);
+      item.hidden=!show;
+      if(show){ visible++; }
+    });
+    buttons.forEach(function(b){
+      b.setAttribute("aria-pressed", b.getAttribute("data-filter")===filter ? "true" : "false");
+    });
+    if(count){
+      count.textContent=visible+(visible===1?" setup":" setups")+" shown";
+    }
+  }
+  buttons.forEach(function(btn){
+    btn.addEventListener("click",function(){
+      applyFilter(btn.getAttribute("data-filter"));
+    });
+  });
+  applyFilter("all");
+})();
+</script>
+</body>
+</html>
