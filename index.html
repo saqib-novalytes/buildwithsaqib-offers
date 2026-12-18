@@ -3,11 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Setup Guides &amp; $5 Prompt Packs — BuildwithSaqib</title>
-<meta name="description" content="Step-by-step setup guides Saqib Ali actually runs: portfolio + private CRM, weekend booking, inquiry-to-CRM pipeline. Free guides with copy-paste prompts; full packs locked at $5.">
+<title>Portfolio + Private CRM — free step-by-step guide | BuildwithSaqib</title>
+<meta name="description" content="The exact system Saqib Ali runs: a portfolio site with booking and inquiries feeding a private, sign-in-only CRM — built by directing Muse on accounts you own. Free step-by-step guide with copy-paste prompts; full 16-prompt pack $5. Live proof: buildwithsaqib.me and crm.buildwithsaqib.me.">
 <link rel="canonical" href="https://offers.buildwithsaqib.me/">
-<meta property="og:title" content="Real setups, step by step. Steal the system.">
-<meta property="og:description" content="Free step-by-step guides with copy-paste prompts. Full prompt packs $5. Portfolio + booking + inquiry + CRM, built by directing Muse.">
+<meta property="og:title" content="Portfolio + Private CRM in one build — free guide">
+<meta property="og:description" content="Site, booking, inquiry form and a private CRM on accounts you own — the live system at buildwithsaqib.me, written up step by step with copy-paste prompts. Free guide; full pack $5.">
+<meta property="og:site_name" content="BuildwithSaqib">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Portfolio + Private CRM in one build — free guide">
+<meta name="twitter:description" content="The live system behind buildwithsaqib.me + crm.buildwithsaqib.me, step by step with copy-paste prompts. Free guide; full 16-prompt pack $5.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://offers.buildwithsaqib.me/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -133,6 +138,57 @@ details.acc .acc-in ul{margin:0;padding-left:20px}details.acc .acc-in li{margin:
 .keyword-note{font-size:14.5px;color:var(--mut);margin-top:20px}.keyword-note strong{color:var(--gold-deep)}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 h1,h2,h3{letter-spacing:-0.03em}
+
+/* Portfolio+CRM guide refinement (pf-) */
+.card.pf-featured{border:2px solid var(--gold);box-shadow:0 14px 34px rgba(10,22,40,.14)}
+.pf-proof{display:flex;flex-wrap:wrap;gap:8px 16px;font-size:14px;font-weight:700}
+.pf-proof a{color:var(--gold-deep);text-decoration:none;border-bottom:2px solid var(--gold);padding:4px 0}
+.alt .pf-proof a{color:var(--gold-soft)}
+.pf-live{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:14px 0 6px}
+@media(max-width:620px){.pf-live{grid-template-columns:1fr}}
+.pf-live a{display:block;background:var(--navy);color:#fff;border:1px solid var(--line-dark);border-radius:14px;padding:18px;text-decoration:none}
+.pf-live a:hover{background:var(--navy-2)}
+.pf-live small{display:block;font-size:11.5px;font-weight:800;letter-spacing:.13em;text-transform:uppercase;color:var(--gold-soft);margin-bottom:6px}
+.pf-live strong{font-family:"Space Grotesk","DM Sans",sans-serif;font-size:19px;display:block}
+.pf-live span{color:#d3dcee;font-size:14.5px;display:block;margin-top:5px}
+.pf-arch{background:var(--navy-3);border:1px solid var(--line-dark);border-radius:16px;padding:22px 18px;margin:14px 0 6px}
+.pf-arch-row{display:flex;align-items:stretch;gap:0;flex-wrap:wrap}
+.pf-node{flex:1 1 120px;background:var(--navy-2);border:1.5px solid var(--gold);border-radius:12px;padding:12px 10px;text-align:center;color:#fff}
+.pf-node strong{display:block;font-family:"Space Grotesk","DM Sans",sans-serif;font-size:15.5px;line-height:1.25}
+.pf-node span{display:block;color:#d3dcee;font-size:12.5px;margin-top:4px;line-height:1.4}
+.pf-node.alt-node{border-color:rgba(232,213,168,.45)}
+.pf-arrow{flex:0 0 26px;display:flex;align-items:center;justify-content:center;color:var(--gold);font-size:19px;font-weight:700}
+.pf-arch-note{color:#d3dcee;font-size:13.5px;text-align:center;margin-top:14px}
+.pf-arch-note strong{color:var(--gold-soft)}
+@media(max-width:620px){.pf-arch-row{flex-direction:column}.pf-arrow{transform:rotate(90deg);flex-basis:24px}}
+.pf-compare{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:14px 0 6px}
+@media(max-width:620px){.pf-compare{grid-template-columns:1fr}}
+.pf-compare>div{border:1px solid var(--line);border-radius:14px;padding:18px 20px;background:#fff}
+.pf-compare>div.full{background:var(--ivory);border-color:var(--gold)}
+.pf-compare h4{margin:0 0 10px;font-size:17px}
+.pf-compare ul{margin:0;padding-left:19px;color:var(--mut);font-size:15px}
+.pf-compare li{margin:6px 0}
+.pf-share{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.pf-share .btn{min-height:48px;padding:11px 20px;font-size:14.5px}
+.btn-outline{background:transparent;color:var(--gold-soft);border-color:rgba(232,213,168,.7)}
+.btn-outline:hover{background:rgba(255,255,255,.08)}
+.guide-body .btn-outline{color:var(--gold-deep);border-color:var(--gold)}
+@media print{
+  .nav,.hero,.how,.sec,.news,footer,.guide-close,.pf-share,.upsell .btn,.copy-btn{display:none!important}
+  body.locked{overflow:visible}
+  .guide-overlay{position:static;background:#fff;overflow:visible}
+  .guide-panel{box-shadow:none;margin:0;max-width:none;border-radius:0}
+  .guide-head{background:#fff;color:#000;padding:0 0 14px;border-bottom:2px solid #000}
+  .guide-head h2{color:#000}.guide-head .lede{color:#222}
+  .guide-body{padding:16px 0}
+  .prompt{background:#fff;border-color:#999}.prompt pre{color:#000}
+  .prompt-bar span{color:#000}
+  .pf-arch,.pf-live a,.upsell{background:#fff;color:#000;border-color:#999}
+  .pf-node{background:#fff;color:#000;border-color:#666}
+  .pf-node span,.pf-arch-note,.pf-live span,.upsell p{color:#222}
+  .upsell h3{color:#000}
+  a{color:#000}
+}
 </style>
 </head>
 <body>
@@ -168,10 +224,11 @@ h1,h2,h3{letter-spacing:-0.03em}
 <div class="sec-head"><span class="sec-num">01</span><h2>From the videos</h2></div>
 <p class="sec-sub">Saw it in a reel? The full setup is written up here — every step, every prompt, nothing held back for the screenshot you forgot to take. New guides land here as the videos go out on <a href="https://www.instagram.com/buildwithsaqib.setups/">@buildwithsaqib.setups</a>.</p>
 <div class="cards">
-<article class="card">
+<article class="card pf-featured">
 <div class="badges"><span class="badge solid">Latest video</span><span class="badge">Free guide</span><span class="badge">4 prompts</span></div>
 <h3>Stop sending people to a dead portfolio</h3>
 <p>Mine books calls, takes inquiries and feeds a private CRM — built by directing Muse, not by paying for another SaaS. The full setup, step by step.</p>
+<p class="pf-proof"><a href="https://www.buildwithsaqib.me/" target="_blank" rel="noopener">Live site ↗</a><a href="https://crm.buildwithsaqib.me/" target="_blank" rel="noopener">Private CRM ↗</a></p>
 <div class="chips"><span class="chip">Portfolio</span><span class="chip">CRM</span><span class="chip">Muse</span><span class="chip">Setup guide</span></div>
 <button class="btn btn-navy" type="button" data-guide="guide-portfolio">Open the free guide</button>
 </article>
@@ -195,11 +252,12 @@ h1,h2,h3{letter-spacing:-0.03em}
 <div class="sec-head"><span class="sec-num">02</span><h2>Free setup guides</h2></div>
 <p class="sec-sub">The same guides, as a library. Each one is complete enough to build from: what you need, numbered steps, copy-paste prompts, honest caveats and troubleshooting. The $5 pack adds the full prompt sequence and every checklist.</p>
 <div class="cards">
-<article class="card">
-<div class="badges"><span class="badge solid">Free setup</span><span class="badge">4 prompts</span></div>
+<article class="card pf-featured">
+<div class="badges"><span class="badge solid">Free setup</span><span class="badge">4 prompts</span><span class="badge">Live proof</span></div>
 <h3>Portfolio + private CRM in one build</h3>
-<p>Site, booking, inquiry form and a sign-in-only CRM with dashboard, contacts, pipeline and tasks — on accounts you own.</p>
-<ul><li>Data + connections checklist</li><li>Intake prompt that stops invented copy</li><li>Deploy + domain steps</li></ul>
+<p>Site, booking, inquiry form and a sign-in-only CRM with dashboard, contacts, pipeline and tasks — on accounts you own. This is the exact system running my own site.</p>
+<ul><li>Architecture + what each piece does</li><li>Data + connections checklist</li><li>Intake prompt that stops invented copy</li><li>Deploy, domain + end-to-end test steps</li></ul>
+<p class="pf-proof"><a href="https://www.buildwithsaqib.me/" target="_blank" rel="noopener">buildwithsaqib.me ↗</a><a href="https://crm.buildwithsaqib.me/" target="_blank" rel="noopener">crm.buildwithsaqib.me ↗</a></p>
 <div class="chips"><span class="chip">Muse</span><span class="chip">GitHub</span><span class="chip">Vercel</span></div>
 <button class="btn btn-navy" type="button" data-guide="guide-portfolio">Read step by step</button>
 </article>
@@ -225,11 +283,12 @@ h1,h2,h3{letter-spacing:-0.03em}
 <div class="sec-head"><span class="sec-num">03</span><h2>Locked packs — $5</h2></div>
 <p class="sec-sub">The free guide shows the system. The pack is the exact sequence I used: every prompt in order, the data checklist, the connections, the fixes. $5 + VAT where applicable, personal-use licence. Checkout is opening — email me and I will send the checkout link and the pack.</p>
 <div class="cards">
-<article class="card">
+<article class="card pf-featured">
 <div class="badges"><span class="badge lock">Locked $5</span><span class="badge solid">16 prompts</span><span class="badge">6 themes</span></div>
 <h3>Full Portfolio + CRM Prompt Pack</h3>
-<p>Site, booking, inquiry, CRM, deploy, domain, legal pages, mobile QA and launch — plus six complete themes, including Premium Navy + Gold.</p>
-<ul><li>16 core prompts in build order</li><li>Data + connections checklist</li><li>Troubleshooting quick reference</li></ul>
+<p>The complete sequence behind the free guide: site, booking, inquiry, CRM, deploy, domain, legal pages, mobile QA and launch — plus six complete themes, including Premium Navy + Gold.</p>
+<ul><li>16 core prompts in build order</li><li>Data + connections checklist</li><li>Theme prompts + troubleshooting reference</li></ul>
+<p class="pf-proof"><a href="https://www.buildwithsaqib.me/" target="_blank" rel="noopener">See the result live ↗</a><a href="#guide-portfolio" data-guide-link="guide-portfolio">Read the free guide first</a></p>
 <p class="price">$5 <small>+ VAT where applicable</small></p>
 <a class="btn btn-gold" href="mailto:hello@buildwithsaqib.me?subject=Unlock%20Full%20Portfolio%20%2B%20CRM%20Prompt%20Pack%20($5)">Email to unlock — $5</a>
 <p class="micro">Gumroad checkout opening. Email gets you the link first.</p>
@@ -315,11 +374,49 @@ h1,h2,h3{letter-spacing:-0.03em}
 <template id="guide-portfolio">
 <div class="guide-head">
 <button class="guide-close" type="button" data-close aria-label="Close guide">×</button>
-<div class="badges"><span class="badge solid">Free guide</span><span class="badge">4 prompts</span><span class="badge">Comment CRM</span></div>
-<h2 id="overlay-title">Stop sending people to a dead portfolio</h2>
-<p class="lede">A portfolio that only lists your work makes visitors do the rest. This setup adds booking, inquiries and a private CRM behind it — built by directing Muse on accounts you own, verified step by step as it goes.</p>
+<div class="badges"><span class="badge solid">Free guide</span><span class="badge">4 prompts</span><span class="badge">Live system</span></div>
+<h2 id="overlay-title">Portfolio + private CRM in one build</h2>
+<p class="lede">Stop sending people to a dead portfolio. This is the exact system behind my own site: a portfolio that books calls and takes inquiries, feeding a private CRM only I can sign in to — built by directing Muse on accounts I own, verified step by step as it went.</p>
+<div class="pf-share">
+<button class="btn btn-gold" type="button" data-copy-link>Copy share link</button>
+<button class="btn btn-outline" type="button" data-print>Print / save PDF</button>
+</div>
 </div>
 <div class="guide-body">
+<h3>What this is</h3>
+<p>Four pieces that work as one system, with no per-seat SaaS bill: a <strong>portfolio site</strong> that presents your work, a <strong>booking popup</strong> that only offers your real hours, a <strong>custom inquiry form</strong> that stores every lead, and a <strong>private CRM</strong> — dashboard, contacts, calendar, pipeline, workflows and tasks — behind a sign-in restricted to your account. Bookings and inquiries land in the CRM without manual entry.</p>
+<h3>See it live first</h3>
+<p>Do not take the guide's word for it. Both halves of this system are running in production:</p>
+<div class="pf-live">
+<a href="https://www.buildwithsaqib.me/" target="_blank" rel="noopener"><small>Live proof · Public</small><strong>buildwithsaqib.me ↗</strong><span>Portfolio, booking popup and inquiry form — book a weekend slot or send a test inquiry.</span></a>
+<a href="https://crm.buildwithsaqib.me/" target="_blank" rel="noopener"><small>Live proof · Private</small><strong>crm.buildwithsaqib.me ↗</strong><span>The CRM itself. It will refuse your sign-in — that refusal is the point: access is restricted to one account.</span></a>
+</div>
+<h3>How it fits together</h3>
+<div class="pf-arch" role="img" aria-label="Architecture: visitor uses the portfolio site, booking and inquiry form write to Google Calendar and Sheets, and the private CRM reads the same backend. GitHub and Vercel deploy both sites.">
+<div class="pf-arch-row">
+<div class="pf-node"><strong>Visitor</strong><span>Recruiter or client</span></div><div class="pf-arrow" aria-hidden="true">→</div>
+<div class="pf-node"><strong>Portfolio site</strong><span>Case studies · booking popup · inquiry form</span></div><div class="pf-arrow" aria-hidden="true">→</div>
+<div class="pf-node"><strong>Google backend</strong><span>Calendar + Meet · Sheets · Gmail</span></div><div class="pf-arrow" aria-hidden="true">→</div>
+<div class="pf-node"><strong>Private CRM</strong><span>Dashboard · contacts · pipeline · tasks</span></div>
+</div>
+<p class="pf-arch-note"><strong>Deploy:</strong> GitHub → Vercel auto-deploy for both sites · <strong>Data:</strong> stays in your Google account · <strong>Access:</strong> CRM sign-in restricted to you</p>
+</div>
+<h3>Free guide vs full pack</h3>
+<div class="pf-compare">
+<div><h4>This free guide</h4><ul>
+<li>The architecture and build order</li>
+<li>4 starter prompts: intake, build order, deploy, end-to-end test</li>
+<li>Data + connections checklist</li>
+<li>Honest limits and troubleshooting</li>
+</ul></div>
+<div class="full"><h4>Full pack — $5</h4><ul>
+<li>All 16 prompts in build order, nothing skipped</li>
+<li>Content rules, hero polish, legal pages, mobile QA, launch checklist</li>
+<li>Six complete themes, incl. Premium Navy + Gold</li>
+<li>Troubleshooting quick reference</li>
+</ul></div>
+</div>
+<p>The free guide is complete enough to build from. The pack exists so you never guess what prompt comes next.</p>
 <h3>What you need</h3>
 <div class="need"><ul>
 <li><strong>Muse</strong> with Gmail, Google Calendar, Sheets/Forms and Drive connected — one build account, used consistently.</li>
@@ -362,10 +459,12 @@ After each step show me the live result and what you tested. Do not move on unti
 <pre>Run an end-to-end test of the full visitor journey and report pass/fail per step: page loads on mobile, booking completes with Meet link + confirmation + reminders, reschedule and cancel work and free the slot, inquiry lands in the Sheet and my inbox with reply-to set to the inquirer, CRM sign-in works for me and is refused for another account. List every test record I need to delete afterwards.</pre></div>
 <div class="check"><strong>Check:</strong> delete the test booking and inquiry, so no fake record blocks a real slot or pollutes your pipeline.</div></li>
 </ol>
-<details class="acc"><summary>The honest numbers</summary><div class="acc-in">
+<details class="acc"><summary>Honest limits — read before you build</summary><div class="acc-in">
 <p>Hosting can genuinely be free to start: Vercel Hobby, GitHub, and Google apps on a normal account. What is not free is Muse itself — you need a plan that lets it build and verify properly.</p>
 <p>This is a system you own, not a SaaS: that means no per-seat CRM bill, but also that updates are yours. The weekly-review prompt in the full pack is how that stays a 15-minute job instead of a rebuild.</p>
 <p>One evening gets the structure live. Copy polish, legal pages and mobile QA are real steps, not afterthoughts — budget a second session for them.</p>
+<p>It will not bring you clients or job offers by itself. It removes friction for people already interested — traffic and proof of work are still on you.</p>
+<p>The CRM is deliberately small: one user, your data, your rules. If you need a team, roles and permissions, or a mobile app, a commercial CRM is the honest answer instead.</p>
 </div></details>
 <details class="acc"><summary>If something goes wrong</summary><div class="acc-in"><ul>
 <li><strong>Pale text on light background:</strong> say so plainly and ask for contrast ratios per element, checked in both colour modes at 390px. “Looks fine on desktop” is not a check.</li>
@@ -377,8 +476,12 @@ After each step show me the live result and what you tested. Do not move on unti
 <h3>Want every prompt, in order?</h3>
 <p>The full pack has all 16 prompts — content rules, theme, hero polish, booking, inquiry, CRM, deploy, domain, legal pages, mobile QA, launch checklist — plus the data checklist and six themes. $5 + VAT where applicable.</p>
 <a class="btn btn-gold" href="mailto:hello@buildwithsaqib.me?subject=Unlock%20Full%20Portfolio%20%2B%20CRM%20Prompt%20Pack%20($5)">Email to unlock the full pack — $5</a>
+<div class="pf-share">
+<button class="btn btn-outline" type="button" data-copy-link>Copy share link</button>
+<a class="btn btn-outline" href="https://www.buildwithsaqib.me/" target="_blank" rel="noopener">See it live ↗</a>
 </div>
-<p class="keyword-note">Saw the video? Comment <strong>CRM</strong> on Instagram and I will send you this guide.</p>
+</div>
+<p class="keyword-note">Sharing with a colleague? The copy-link button gives the direct link to this guide. Saw the video? Comment <strong>CRM</strong> on Instagram and I will send it to you.</p>
 </div>
 </template>
 
@@ -504,6 +607,8 @@ Each new inquiry also creates a contact + pipeline card at stage [New] in my CRM
   var overlay=document.getElementById('overlay');
   var panel=document.getElementById('overlay-panel');
   var lastFocus=null;
+  var baseTitle=document.title;
+  var guideTitles={'guide-portfolio':'Portfolio + Private CRM in one build — free guide | BuildwithSaqib'};
   function openGuide(id){
     var tpl=document.getElementById(id);
     if(!tpl)return;
@@ -515,6 +620,7 @@ Each new inquiry also creates a contact + pipeline card at stage [New] in my CRM
     overlay.scrollTop=0;
     document.body.classList.add('locked');
     if(location.hash!=='#'+id){history.replaceState(null,'','#'+id);}
+    if(guideTitles[id])document.title=guideTitles[id];
     var close=panel.querySelector('[data-close]');
     if(close)close.focus();
     wirePanel();
@@ -525,11 +631,24 @@ Each new inquiry also creates a contact + pipeline card at stage [New] in my CRM
     panel.innerHTML='';
     document.body.classList.remove('locked');
     history.replaceState(null,'',location.pathname+location.search);
+    document.title=baseTitle;
     if(lastFocus&&lastFocus.focus)lastFocus.focus();
   }
   function wirePanel(){
     var close=panel.querySelector('[data-close]');
     if(close)close.addEventListener('click',closeGuide);
+    panel.querySelectorAll('[data-copy-link]').forEach(function(btn){
+      btn.addEventListener('click',function(){
+        var url=location.origin+location.pathname+'#'+(location.hash.replace('#','')||'guide-portfolio');
+        function done(){var t=btn.textContent;btn.textContent='Link copied ✓';setTimeout(function(){btn.textContent=t;},2000);}
+        if(navigator.clipboard&&navigator.clipboard.writeText){
+          navigator.clipboard.writeText(url).then(done,function(){window.prompt('Copy this link:',url);});
+        }else{window.prompt('Copy this link:',url);}
+      });
+    });
+    panel.querySelectorAll('[data-print]').forEach(function(btn){
+      btn.addEventListener('click',function(){window.print();});
+    });
     panel.querySelectorAll('.copy-btn').forEach(function(btn){
       btn.addEventListener('click',function(){
         var pre=btn.closest('.prompt').querySelector('pre');
@@ -550,6 +669,17 @@ Each new inquiry also creates a contact + pipeline card at stage [New] in my CRM
   }
   document.querySelectorAll('[data-guide]').forEach(function(btn){
     btn.addEventListener('click',function(){openGuide(btn.getAttribute('data-guide'));});
+  });
+  document.querySelectorAll('[data-guide-link]').forEach(function(a){
+    a.addEventListener('click',function(e){e.preventDefault();openGuide(a.getAttribute('data-guide-link'));});
+  });
+  window.addEventListener('hashchange',function(){
+    var id=location.hash.replace('#','');
+    if(id.indexOf('guide-')===0&&document.getElementById(id)){openGuide(id);}
+    else if(overlay.classList.contains('open')){closeGuide();}
+  });
+  window.addEventListener('beforeprint',function(){
+    panel.querySelectorAll('details.acc').forEach(function(d){d.open=true;});
   });
   overlay.addEventListener('click',function(e){if(e.target===overlay)closeGuide();});
   document.addEventListener('keydown',function(e){
