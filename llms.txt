@@ -1,0 +1,13 @@
+# BuildwithSaqib Offers
+
+> Free step-by-step guide to the Portfolio + Private CRM system Saqib Ali runs: a portfolio site with booking and inquiries feeding a private, sign-in-only CRM, built by directing Muse on accounts you own.
+
+## Pages
+
+- [Portfolio + Private CRM guide](https://offers.buildwithsaqib.me/): The system explained step by step with copy-paste prompts.
+- [Free 16-Prompt Pack](https://offers.buildwithsaqib.me/system/): The complete 16 prompts and 6 themes, free at launch with no email gate.
+
+## Contact
+
+- Email: hello@buildwithsaqib.me
+- Live portfolio: https://www.buildwithsaqib.me/
