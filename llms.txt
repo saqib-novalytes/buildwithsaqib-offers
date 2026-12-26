@@ -1,13 +1,12 @@
-# BuildwithSaqib Offers
+# BuildwithSaqib setups
 
-> Free step-by-step guide to the Portfolio + Private CRM system Saqib Ali runs: a portfolio site with booking and inquiries feeding a private, sign-in-only CRM, built by directing Muse on accounts you own.
+Free step-by-step CRM/automation setups with copy-paste prompts by Saqib Ali, Vienna.
 
-## Pages
-
-- [Portfolio + Private CRM guide](https://offers.buildwithsaqib.me/): The system explained step by step with copy-paste prompts.
-- [Free 16-Prompt Pack](https://offers.buildwithsaqib.me/system/): The complete 16 prompts and 6 themes, free at launch with no email gate.
-
-## Contact
-
-- Email: hello@buildwithsaqib.me
-- Live portfolio: https://www.buildwithsaqib.me/
+- Your CRM is half-built: fix these 3 first: https://offers.buildwithsaqib.me/articles/half-built-crm/
+- Where are your booked calls going? 5 CRM leaks: https://offers.buildwithsaqib.me/articles/crm-leaks-checklist/
+- Two people booked a call. One will ghost you.: https://offers.buildwithsaqib.me/articles/two-bookings-ghost/
+- Your bot messaged a lead your rep already answered: https://offers.buildwithsaqib.me/articles/stop-on-reply/
+- Stop paying for these 9 tools — with the fine print: https://offers.buildwithsaqib.me/articles/stop-paying-9-tools/
+- 3 automations that answer while you are busy: https://offers.buildwithsaqib.me/articles/3-automations/
+- Stop renting software you could own — carefully: https://offers.buildwithsaqib.me/articles/stop-renting-stack/
+- Portfolio + Private CRM 16-prompt pack (free): https://offers.buildwithsaqib.me/system/
