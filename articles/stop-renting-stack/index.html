@@ -1,6 +1,6 @@
 <!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Stop renting software you could own — carefully | BuildwithSaqib</title><meta name="description" content="Three swaps, with the caveats nobody mentions. Free is not free if nobody maintains it.">
-<link rel="canonical" href="https://offers.buildwithsaqib.me/articles/stop-renting-stack/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/favicon.svg"><meta name="theme-color" content="#0a1628"><link rel="canonical" href="https://offers.buildwithsaqib.me/articles/stop-renting-stack/">
 <meta property="og:title" content="Stop renting software you could own — carefully"><meta property="og:description" content="Three swaps, with the caveats nobody mentions. Free is not free if nobody maintains it.">
 <meta property="og:type" content="article"><meta property="og:url" content="https://offers.buildwithsaqib.me/articles/stop-renting-stack/">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=DM+Sans:opsz,wght@9..40,400;9..40,600;9..40,700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet"><style>:root{--navy:#0a1628;--gold:#a8843c;--soft:#ecd9ab;--paper:#f6f0e0;--ink:#101d33;--mut:#2f3d57;--line:#c3ab7c}
@@ -13,15 +13,25 @@ h1,h2{font-family:"Space Grotesk","DM Sans",sans-serif;line-height:1.12}h1{font-
 button{background:linear-gradient(135deg,#e6cd8f,#c9a45c);color:#050d18;border:1px solid #8a6a2f;border-radius:12px;padding:13px 22px;font-weight:800;cursor:pointer;margin:14px 0 6px;font-family:inherit}
 .check{background:#fff;border:1px solid var(--line);box-shadow:0 8px 24px rgba(16,29,51,.09);border-radius:16px;padding:20px 24px}.check li{margin:8px 0;color:var(--mut)}
 .caveat{border-left:5px solid var(--gold);background:#f1e7d0;color:var(--ink);padding:16px 20px;border-radius:0 12px 12px 0}
-footer{background:#050d18;color:#c7d3e6;padding:30px 0}footer a{color:var(--soft)}</style></head><body>
-<header><div class="wrap"><a href="/">← BuildwithSaqib setups</a><div class="eyebrow">Reel · 2 Jan 2027 · @buildwithsaqib.setups</div>
+footer{background:#050d18;color:#c7d3e6;padding:30px 0}footer a{color:var(--soft)}
+.ic{width:18px;height:18px;flex:none;vertical-align:-3px}
+.brand-link{display:inline-flex;align-items:center;gap:10px}
+.brand-link svg{width:34px;height:34px}
+.eyebrow{display:flex;align-items:center;gap:8px}.eyebrow .ic{width:16px;height:16px}
+button{display:inline-flex;align-items:center;gap:8px}
+.check ul{list-style:none;padding-left:2px}.check li{position:relative;padding-left:26px}
+.check li::before{content:"";position:absolute;left:0;top:8px;width:14px;height:8px;border-left:3px solid #a8843c;border-bottom:3px solid #a8843c;transform:rotate(-45deg);border-radius:1px}
+h2{display:flex;align-items:flex-start;gap:10px}h2 .ic{margin-top:5px}h2 .ic{width:24px;height:24px;color:#a8843c}
+footer .wrap{display:flex;align-items:center;gap:10px;flex-wrap:wrap}footer svg{width:28px;height:28px}
+</style></head><body>
+<header><div class="wrap"><a class="brand-link" href="/"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="2" y="2" width="44" height="44" rx="11" fill="#12263f" stroke="#c6a15b" stroke-width="2"/><path d="M16 36V12h8a6 6 0 0 1 0 12h-8m0 0h10a6 6 0 0 1 0 12H16" fill="none" stroke="#e8d5a8" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>← BuildwithSaqib setups</span></a><div class="eyebrow"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M10 8.2 16 12l-6 3.8z"/></svg>Reel · 2 Jan 2027 · @buildwithsaqib.setups</div>
 <h1>Stop renting software you could own — carefully</h1><p class="lede">Three swaps, with the caveats nobody mentions. Free is not free if nobody maintains it.</p></div></header>
 <main><div class="wrap"><h2>Calendly → Cal.com</h2><p>Free plan covers 1 user. Perfect solo, not for a whole team — check seats before you move.</p><h2>Zapier → self-hosted automation</h2><p>Community editions can be free to self-host, but the server, updates and backups become your job and your cost.</p><h2>Salesforce → Twenty</h2><p>Open core, free to self-host; the cloud version is paid. Check which features you actually need before migrating data.</p>
-<h2>Copy this prompt</h2><p>Paste it into Muse with your own CRM/accounts. It asks for drafts and proof first — nothing switches on without your approval.</p>
+<h2><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>Copy this prompt</h2><p>Paste it into Muse with your own CRM/accounts. It asks for drafts and proof first — nothing switches on without your approval.</p>
 <div class="prompt" id="prompt">Compare my current booking, automation and CRM subscriptions against ownable alternatives. For each swap show: what the free tier really covers, hosting and maintenance cost, migration effort, and what breaks. Recommend one swap to test first, in parallel, before cancelling anything.</div>
-<button onclick="navigator.clipboard.writeText(document.getElementById('prompt').innerText);this.textContent='Copied ✓'">Copy prompt</button>
-<h2>Checklist</h2><div class="check"><ul><li>Seat/user limits checked</li><li>Hosting + backup cost counted</li><li>Migration tested in parallel</li><li>Data export proven before cancelling</li><li>One swap at a time</li></ul></div>
-<h2>Honest caveat</h2><p class="caveat">Swap one tool at a time. Test it, check the caveats, then cancel.</p>
+<button onclick="navigator.clipboard.writeText(document.getElementById('prompt').innerText);this.textContent='Copied ✓'"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>Copy prompt</button>
+<h2><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5"/></svg>Checklist</h2><div class="check"><ul><li>Seat/user limits checked</li><li>Hosting + backup cost counted</li><li>Migration tested in parallel</li><li>Data export proven before cancelling</li><li>One swap at a time</li></ul></div>
+<h2><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z"/><path d="m9 12 2 2 4-4"/></svg>Honest caveat</h2><p class="caveat">Swap one tool at a time. Test it, check the caveats, then cancel.</p>
 <p>Want the full system behind these setups? <a href="/system/">Get the free 16-prompt Portfolio + Private CRM pack</a> — no email needed. Questions: <a href="mailto:hello@buildwithsaqib.me">hello@buildwithsaqib.me</a></p>
-</div></main><footer><div class="wrap">© 2026 Saqib Ali · Vienna · <a href="https://www.buildwithsaqib.me">buildwithsaqib.me</a> · <a href="/">All setups</a></div></footer>
+</div></main><footer><div class="wrap"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="2" y="2" width="44" height="44" rx="11" fill="#12263f" stroke="#c6a15b" stroke-width="2"/><path d="M16 36V12h8a6 6 0 0 1 0 12h-8m0 0h10a6 6 0 0 1 0 12H16" fill="none" stroke="#e8d5a8" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>© 2026 Saqib Ali · Vienna · <a href="https://www.buildwithsaqib.me">buildwithsaqib.me</a> · <a href="/">All setups</a></span></div></footer>
 </body></html>
