@@ -140,7 +140,7 @@ details.acc .acc-in{padding:0 20px 18px;color:var(--mut)}
 details.acc .acc-in p{margin-bottom:10px}
 details.acc .acc-in ul{margin:0;padding-left:20px}details.acc .acc-in li{margin:6px 0}
 .upsell{background:var(--navy);color:#fff;border-radius:16px;padding:26px;margin-top:32px}
-.upsell h3{color:#fff;margin:0 0 10px}.upsell p{color:#d3dcee;margin-bottom:18px}
+.upsell h3,.guide-body .upsell h3{color:#fff;margin:0 0 10px}.upsell p,.guide-body .upsell p{color:#d3dcee;margin-bottom:18px}
 .keyword-note{font-size:14.5px;color:var(--mut);margin-top:20px}.keyword-note strong{color:var(--gold-deep)}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 h1,h2,h3{letter-spacing:-0.03em}
@@ -157,16 +157,18 @@ h1,h2,h3{letter-spacing:-0.03em}
 .pf-live small{display:block;font-size:11.5px;font-weight:800;letter-spacing:.13em;text-transform:uppercase;color:var(--gold-soft);margin-bottom:6px}
 .pf-live strong{font-family:"Space Grotesk","DM Sans",sans-serif;font-size:19px;display:block}
 .pf-live span{color:#d3dcee;font-size:14.5px;display:block;margin-top:5px}
-.pf-arch{background:var(--navy-3);border:1px solid var(--line-dark);border-radius:16px;padding:22px 18px;margin:14px 0 6px}
+.pf-arch{background:var(--navy-3);border:1px solid var(--line-dark);border-radius:16px;padding:18px 16px;margin:14px 0 6px}
 .pf-arch-row{display:flex;align-items:stretch;gap:0;flex-wrap:wrap}
-.pf-node{flex:1 1 120px;background:var(--navy-2);border:1.5px solid var(--gold);border-radius:12px;padding:12px 10px;text-align:center;color:#fff}
+.pf-node{flex:1 1 120px;background:var(--navy-2);border:1.5px solid var(--gold);border-radius:12px;padding:14px 12px;text-align:center;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px}
+.pf-node .icon-badge{display:inline-flex;align-items:center;justify-content:center;color:var(--gold-soft);width:40px;height:40px;border-radius:12px;background:rgba(198,161,91,.14);margin:0 0 6px}
+.pf-node .icon-badge .ic{width:22px;height:22px}
 .pf-node strong{display:block;font-family:"Space Grotesk","DM Sans",sans-serif;font-size:15.5px;line-height:1.25}
 .pf-node span{display:block;color:#d3dcee;font-size:12.5px;margin-top:4px;line-height:1.4}
 .pf-node.alt-node{border-color:rgba(232,213,168,.45)}
 .pf-arrow{flex:0 0 26px;display:flex;align-items:center;justify-content:center;color:var(--gold);font-size:19px;font-weight:700}
-.pf-arch-note{color:#d3dcee;font-size:13.5px;text-align:center;margin-top:14px}
-.pf-arch-note strong{color:var(--gold-soft)}
-@media(max-width:620px){.pf-arch-row{flex-direction:column}.pf-arrow{transform:rotate(90deg);flex-basis:24px}}
+.pf-arch-note,.guide-body .pf-arch-note{color:#e6edf8;font-size:13.5px;line-height:1.55;text-align:center;margin:14px 0 0}
+.pf-arch-note strong,.guide-body .pf-arch-note strong{color:var(--gold-soft)}
+@media(max-width:620px){.pf-arch{padding:14px 12px}.pf-arch-row{flex-direction:column;align-items:stretch}.pf-node{flex:none;width:100%;padding:12px 14px}.pf-arrow{transform:rotate(90deg);flex:none;height:22px;font-size:17px}}
 .pf-compare{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:14px 0 6px}
 @media(max-width:620px){.pf-compare{grid-template-columns:1fr}}
 .pf-compare>div{border:1px solid var(--line);border-radius:14px;padding:18px 20px;background:#fff}
@@ -363,10 +365,10 @@ h1,h2,h3{letter-spacing:-0.03em}
 <h3>How it fits together</h3>
 <div class="pf-arch" role="img" aria-label="Architecture: visitor uses the portfolio site, booking and inquiry form write to Google Calendar and Sheets, and the private CRM reads the same backend. GitHub and Vercel deploy both sites.">
 <div class="pf-arch-row">
-<div class="pf-node"><strong>Visitor</strong><span>Recruiter or client</span></div><div class="pf-arrow" aria-hidden="true">→</div>
-<div class="pf-node"><strong>Portfolio site</strong><span>Case studies · booking popup · inquiry form</span></div><div class="pf-arrow" aria-hidden="true">→</div>
-<div class="pf-node"><strong>Google backend</strong><span>Calendar + Meet · Sheets · Gmail</span></div><div class="pf-arrow" aria-hidden="true">→</div>
-<div class="pf-node"><strong>Private CRM</strong><span>Dashboard · contacts · pipeline · tasks</span></div>
+<div class="pf-node"><span class="icon-badge" aria-hidden="true"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6 8-6s8 2 8 6"/></svg></span><strong>Visitor</strong><span>Recruiter or client</span></div><div class="pf-arrow" aria-hidden="true">→</div>
+<div class="pf-node"><span class="icon-badge" aria-hidden="true"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></span><strong>Portfolio site</strong><span>Case studies · booking popup · inquiry form</span></div><div class="pf-arrow" aria-hidden="true">→</div>
+<div class="pf-node"><span class="icon-badge" aria-hidden="true"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14c0 1.7 4 3 9 3s9-1.3 9-3V5"/><path d="M3 12c0 1.7 4 3 9 3s9-1.3 9-3"/></svg></span><strong>Google backend</strong><span>Calendar + Meet · Sheets · Gmail</span></div><div class="pf-arrow" aria-hidden="true">→</div>
+<div class="pf-node"><span class="icon-badge" aria-hidden="true"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="10" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></span><strong>Private CRM</strong><span>Dashboard · contacts · pipeline · tasks</span></div>
 </div>
 <p class="pf-arch-note"><strong>Deploy:</strong> GitHub → Vercel auto-deploy for both sites · <strong>Data:</strong> stays in your Google account · <strong>Access:</strong> CRM sign-in restricted to you</p>
 </div>
