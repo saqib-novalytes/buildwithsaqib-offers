@@ -1,0 +1,187 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>I don't work alone. I run an AI team — build yours | BuildwithSaqib</title><meta name="description" content="One boss, one head manager controlling the tools, a creator and a builder. The exact setup, copy-paste prompts and honest caveats to build your own virtual AI team.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/favicon.svg"><meta name="theme-color" content="#0a1628"><link rel="canonical" href="https://offers.buildwithsaqib.me/articles/build-your-ai-team/">
+<meta property="og:title" content="I don't work alone. I run an AI team — build yours"><meta property="og:description" content="One boss, one head manager controlling the tools, a creator and a builder. The exact setup, copy-paste prompts and honest caveats to build your own virtual AI team.">
+<meta property="og:type" content="article"><meta property="og:url" content="https://offers.buildwithsaqib.me/articles/build-your-ai-team/">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=DM+Sans:opsz,wght@9..40,400;9..40,600;9..40,700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet"><style>:root{--navy:#0a1628;--gold:#a8843c;--soft:#ecd9ab;--paper:#f6f0e0;--ink:#101d33;--mut:#2f3d57;--line:#c3ab7c}
+*{box-sizing:border-box}body{margin:0;font-family:"DM Sans",system-ui,sans-serif;background:var(--paper);color:var(--ink);line-height:1.65}
+.wrap{max-width:820px;margin:0 auto;padding:0 20px}header{background:linear-gradient(150deg,#071222,#0d213f);color:#fff;padding:52px 0 42px}
+header a{color:var(--soft);font-weight:700;text-decoration:none}.eyebrow{color:var(--soft);letter-spacing:.16em;text-transform:uppercase;font-size:12px;font-weight:700;margin:22px 0 12px}
+h1,h2{font-family:"Space Grotesk","DM Sans",sans-serif;line-height:1.12}h1{font-size:clamp(32px,5vw,50px);margin:0 0 16px}h2{font-size:26px;margin:34px 0 10px}
+.lede{color:#e3ebf7;font-size:18px}main{padding:36px 0 56px}main p{color:var(--mut)}main a{color:#5c400a;font-weight:700;text-decoration-thickness:2px;text-underline-offset:3px}
+.prompt{background:#071222;color:#f7f1e1;border:1px solid #a8843c;border-radius:16px;padding:22px;white-space:pre-wrap;word-break:break-word;font-family:"JetBrains Mono",monospace;font-size:14.5px}
+button{background:linear-gradient(135deg,#e6cd8f,#c9a45c);color:#050d18;border:1px solid #8a6a2f;border-radius:12px;padding:13px 22px;font-weight:800;cursor:pointer;margin:14px 0 6px;font-family:inherit}
+.check{background:#fff;border:1px solid var(--line);box-shadow:0 8px 24px rgba(16,29,51,.09);border-radius:16px;padding:20px 24px}.check li{margin:8px 0;color:var(--mut)}
+.caveat{border-left:5px solid var(--gold);background:#f1e7d0;color:var(--ink);padding:16px 20px;border-radius:0 12px 12px 0}
+footer{background:#050d18;color:#c7d3e6;padding:30px 0}footer a{color:var(--soft)}
+.ic{width:18px;height:18px;flex:none;vertical-align:-3px}
+.brand-link{display:inline-flex;align-items:center;gap:10px}
+.brand-link svg{width:34px;height:34px}
+.eyebrow{display:flex;align-items:center;gap:8px}.eyebrow .ic{width:16px;height:16px}
+button{display:inline-flex;align-items:center;gap:8px}
+.check ul{list-style:none;padding-left:2px}.check li{position:relative;padding-left:26px}
+.check li::before{content:"";position:absolute;left:0;top:8px;width:14px;height:8px;border-left:3px solid #a8843c;border-bottom:3px solid #a8843c;transform:rotate(-45deg);border-radius:1px}
+h2{display:flex;align-items:flex-start;gap:10px}h2 .ic{margin-top:5px}h2 .ic{width:24px;height:24px;color:#a8843c}
+footer .wrap{display:flex;align-items:center;gap:10px;flex-wrap:wrap}footer svg{width:28px;height:28px}
+.org{display:grid;gap:12px;margin:18px 0 6px}
+.role{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px 20px;box-shadow:0 8px 24px rgba(16,29,51,.09)}
+.role.boss{background:linear-gradient(150deg,#071222,#0d213f);color:#fff;border-color:#a8843c}
+.role.boss p{color:#e3ebf7}
+.role h3{font-family:"Space Grotesk","DM Sans",sans-serif;margin:0 0 4px;font-size:19px}
+.role p{margin:0}
+.tag{display:inline-block;background:#f1e7d0;color:#5c400a;border:1px solid var(--line);border-radius:999px;padding:2px 12px;font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;margin-bottom:8px}
+.role.boss .tag{background:#a8843c;color:#071222;border-color:#a8843c}
+.roles2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(max-width:640px){.roles2{grid-template-columns:1fr}}
+.arrow{text-align:center;color:#a8843c;font-weight:800;font-size:20px;line-height:1}
+.steps{counter-reset:step;list-style:none;padding:0;margin:16px 0}
+.steps li{position:relative;background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px 20px 18px 66px;margin:12px 0;color:var(--mut);box-shadow:0 8px 24px rgba(16,29,51,.09)}
+.steps li::before{counter-increment:step;content:counter(step);position:absolute;left:18px;top:18px;width:34px;height:34px;border-radius:50%;background:linear-gradient(135deg,#e6cd8f,#c9a45c);color:#050d18;font-weight:800;display:flex;align-items:center;justify-content:center;font-family:"Space Grotesk",sans-serif}
+.steps strong{color:var(--ink)}
+.caveat ul{margin:8px 0;padding-left:20px}.caveat li{margin:8px 0}
+</style></head><body>
+<header><div class="wrap"><a class="brand-link" href="/"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="2" y="2" width="44" height="44" rx="11" fill="#12263f" stroke="#c6a15b" stroke-width="2"/><path d="M16 36V12h8a6 6 0 0 1 0 12h-8m0 0h10a6 6 0 0 1 0 12H16" fill="none" stroke="#e8d5a8" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>← BuildwithSaqib setups</span></a><div class="eyebrow"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M10 8.2 16 12l-6 3.8z"/></svg>Reel · Next batch · @buildwithsaqib.setups</div>
+<h1>I don't work alone. I run an AI team — build yours</h1><p class="lede">One person. Inbox, content, code, follow-ups — everything waiting on you. So I built a virtual office: I give one order, the team moves, I just approve. This is the exact setup, and you can build this team too.</p></div></header>
+<main><div class="wrap">
+
+<h2><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 9 5-9 5-9-5 9-5z"/><path d="m3 13 9 5 9-5"/></svg>The team, and who does what</h2>
+<p>Four desks. One clear chain of command. The whole point is that you stop being the person who does every task, and become the person who decides.</p>
+<div class="org">
+<div class="role boss"><span class="tag">Boss — you</span><h3>You give orders. You make final decisions.</h3><p>Publish, money, client data, deleting things — those never leave your desk. Everything else, you delegate.</p></div>
+<div class="arrow">↓ orders &nbsp;·&nbsp; reports ↑</div>
+<div class="role"><span class="tag">Head / Manager — Muse</span><h3>Controls the tools, assigns the work</h3><p>Browser, inbox, calendar, social. Muse takes your order, breaks it into tasks, hands them to the right worker, checks the result, and reports back in one place — so you never switch chats to chase status.</p></div>
+<div class="arrow">↓ assigns &nbsp;·&nbsp; delivers ↑</div>
+<div class="roles2">
+<div class="role"><span class="tag">Creator — Nova</span><h3>Video and content</h3><p>A second Muse account on its own lane: scripts, reels, samples. Content work stops competing with everything else for the same attention.</p></div>
+<div class="role"><span class="tag">Builder — Antigravity</span><h3>Code, research, renders</h3><p>Google's agent for building: sites, automations, video renders, research. Muse drives it through the browser and approves only safe, in-scope steps.</p></div>
+</div>
+</div>
+<p>Above all of it sits one board — my Virtual Team HQ. Every desk shows who is working on what, what is queued, and what is waiting on the boss. A standup button gives the whole team's status in one glance. You will build your version of that board in Step 6 below.</p>
+
+<h2><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a4.5 4.5 0 0 0-6 6L3 18l3 3 5.7-5.7a4.5 4.5 0 0 0 6-6L14 13l-3-3 3.7-3.7z"/></svg>What you need</h2>
+<p><strong>Required:</strong> one Muse account as your head manager. That alone is the starter team — boss plus head already changes how your day works.</p>
+<p><strong>Optional, add when one lane gets busy:</strong> a second Muse account for the creator lane (video/content), and Antigravity for the builder lane (code/research/renders). Do not start with all four desks. Start with the head, feel where it gets crowded, then hire the next desk.</p>
+<p>Honest note: accounts and plans have limits and costs that change. Check the current plan pages before you commit — this guide does not promise any free tier will cover your workload.</p>
+
+<h2><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5"/></svg>Setup, step by step</h2>
+<ol class="steps">
+<li><strong>Name your boss rules.</strong> Before any tool, write how you want to be worked with: tone, what "done" means, when to ask and when to just do it. Prompt 1 below. This one page prevents most frustration later.</li>
+<li><strong>Set up the head manager.</strong> Give Muse the manager job description (Prompt 2): it assigns, it checks, it reports. You talk to the head, not to every worker.</li>
+<li><strong>Give it memory and context.</strong> Your projects, your clients' boundaries, your preferences, where files live. A head that forgets every morning is just a chatbot. Correct it when it gets something wrong and make it save the correction.</li>
+<li><strong>Connect tools one by one.</strong> Inbox first, then calendar, then the rest — one at a time, tested, before the next. Connecting everything on day one is how things break quietly.</li>
+<li><strong>Set the safety boundaries.</strong> Prompt 5. Client data, publishing, money and deleting always come back to the boss. Agent permissions on Request Review, never Turbo.</li>
+<li><strong>Create the team board.</strong> Prompt 6. One visual place: who is doing what, queue, waiting-on-boss, done. If you cannot see it, you will end up chasing it in chats.</li>
+<li><strong>Assign the first real task.</strong> Small, real, checkable. Use the order format (Prompt 3). Review the result like a boss, not like a typist — approve, or send it back with one clear fix.</li>
+<li><strong>Daily standup.</strong> One short report every morning (Prompt 4): what moved, what is blocked, what needs your decision. Decisions one at a time, not stacked.</li>
+</ol>
+
+<h2><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>Copy-paste prompts</h2>
+<p>Every prompt below is free to copy. Replace the brackets with your own details, and read what comes back before anything is switched on.</p>
+
+<h2>Prompt 1 — Boss rules: how to work with me</h2>
+<div class="prompt" id="p1">Save these as my standing rules for how you work with me:
+
+- I am the boss. I give orders and make final decisions. You manage the work.
+- Be direct and honest. If something is not verified, say so. Never claim "done" before checking the result the way I will see it.
+- One decision at a time. Do not stack questions — ask the one that unblocks the work, queue the rest.
+- When you make a mistake, fix the work first. Skip long apologies.
+- Sample first on anything creative: one approved sample before building the full thing.
+- My priorities right now: [your top 2-3 projects]. My working hours/timezone: [yours].
+- Remember corrections. When I correct you, save it so I never repeat it.
+
+Confirm these back to me in your own words, then save them.</div>
+<button onclick="navigator.clipboard.writeText(document.getElementById('p1').innerText);this.textContent='Copied ✓'"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>Copy prompt 1</button>
+
+<h2>Prompt 2 — Head-manager delegation rules</h2>
+<div class="prompt" id="p2">You are the head manager of my virtual team. Your job is not to do every task yourself — it is to run the team:
+
+- When I give an order, break it into tasks and assign each one: yourself, the creator lane [second account / content], or the builder lane [coding/research agent]. Say who got what and why.
+- Keep one board updated: who is doing what, what is queued, what is waiting on me, what is done.
+- Check every result before reporting it. Report outcomes, not activity: what changed, what is verified, what is still open.
+- Handle safe, in-scope approvals yourself. Bring me only real decisions: publishing, money, client data, deleting, or anything irreversible.
+- If a worker is blocked, tell me the same day with the exact blocker and your recommended fix.
+
+Confirm you understand the role, then show me the current board.</div>
+<button onclick="navigator.clipboard.writeText(document.getElementById('p2').innerText);this.textContent='Copied ✓'"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>Copy prompt 2</button>
+
+<h2>Prompt 3 — The order format (assign a task)</h2>
+<div class="prompt" id="p3">ORDER
+Task: [one clear outcome, not a vague area]
+Owner: [head / creator / builder — or "you decide"]
+Done means: [how I will check it — link, file, screenshot, numbers]
+Deadline: [when I need it]
+Boundaries: [what NOT to touch, post, send or spend]
+Report back: [one short message when done, or ask me only if blocked]
+
+Acknowledge the order, name the owner, and put it on the board.</div>
+<button onclick="navigator.clipboard.writeText(document.getElementById('p3').innerText);this.textContent='Copied ✓'"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>Copy prompt 3</button>
+
+<h2>Prompt 4 — Daily standup report</h2>
+<div class="prompt" id="p4">Give me today's standup, short enough to read in one minute:
+
+1. Done since yesterday — outcomes only, with proof where it matters.
+2. In progress — who is on what, and what "done" looks like.
+3. Blocked — the exact blocker and what would unblock it.
+4. Waiting on me — my decisions, one at a time, most important first, each with your recommendation.
+5. Today — the plan in priority order.
+
+No noise, no client-account items I did not ask about. If nothing moved, say so plainly and tell me why.</div>
+<button onclick="navigator.clipboard.writeText(document.getElementById('p4').innerText);this.textContent='Copied ✓'"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>Copy prompt 4</button>
+
+<h2>Prompt 5 — Safety boundaries (non-negotiable)</h2>
+<div class="prompt" id="p5">Save these safety boundaries for the whole team. They override speed, always:
+
+- Client data is off-limits: never touch, read, edit, delete or push any client repo, file, account or project unless I name it exactly. Only work inside [your named workspace/repo].
+- Publishing, sending messages as me, spending money, and deleting anything always need my explicit approval first — every time.
+- Agent permissions stay on Request Review (ask before acting), never Turbo/auto-approve-everything.
+- Never ask me for a password in chat, and never paste one anywhere. Logins go through secure sign-in flows only.
+- If a step could affect a live site, a real customer, or real money, stop and show me the exact action before doing it.
+
+Confirm these are saved, and flag any current setting that breaks them.</div>
+<button onclick="navigator.clipboard.writeText(document.getElementById('p5').innerText);this.textContent='Copied ✓'"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>Copy prompt 5</button>
+
+<h2>Prompt 6 — Build my team board</h2>
+<div class="prompt" id="p6">Build me a visual team board I will actually enjoy opening on my phone:
+
+- Desks for: me (Boss), you (Head), [creator lane], [builder lane]. Each desk shows the current task and status.
+- Four lanes: Doing now / Waiting on boss / Queue / Done.
+- I can tap a desk to see that member's tasks, give a new order, and approve or postpone waiting decisions in one tap.
+- A standup button that summarises the whole team from the board's real data — no fake "live" activity.
+- Update the board whenever a task is assigned, started, blocked or done, and refresh it once a day.
+- Mobile-first, readable, my colours: [your brand colours/fonts].
+
+Show me a preview first. Do not publish anything without my approval.</div>
+<button onclick="navigator.clipboard.writeText(document.getElementById('p6').innerText);this.textContent='Copied ✓'"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>Copy prompt 6</button>
+
+<h2><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a4.5 4.5 0 0 0-6 6L3 18l3 3 5.7-5.7a4.5 4.5 0 0 0 6-6L14 13l-3-3 3.7-3.7z"/></svg>How control works, day to day</h2>
+<p><strong>You give one order.</strong> Not ten messages in five chats — one clear order, in the format above. <strong>The head assigns it</strong> to the right desk and puts it on the board. <strong>Workers deliver</strong> and the head checks the result before it reaches you. <strong>You approve</strong> — or send it back with one clear fix.</p>
+<p>What stays with the boss, always: publishing anything, spending money, touching client data, deleting, and final taste calls on creative work. What leaves your desk: chasing status, switching chats, re-explaining context, and doing the middle steps yourself.</p>
+<p>The board is the contract. If it is not on the board, it is not happening. If it is waiting on you, it sits in your lane until you decide — one decision at a time.</p>
+
+<h2><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5"/></svg>Launch it in one evening — checklist</h2>
+<div class="check"><ul>
+<li>Boss rules written and saved (Prompt 1)</li>
+<li>Head manager role set (Prompt 2) and confirmed back to you</li>
+<li>Memory/context loaded: projects, preferences, file locations</li>
+<li>One tool connected and tested end to end — not five at once</li>
+<li>Safety boundaries saved (Prompt 5), permissions on Request Review</li>
+<li>Team board preview approved (Prompt 6)</li>
+<li>First real order given in the order format (Prompt 3)</li>
+<li>Tomorrow's standup scheduled (Prompt 4)</li>
+</ul></div>
+
+<h2><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z"/><path d="m9 12 2 2 4-4"/></svg>Honest caveats</h2>
+<div class="caveat"><ul>
+<li><strong>This is not magic, and it is not autopilot income.</strong> It is delegation with better tooling. The team still needs clear orders and a boss who actually decides.</li>
+<li><strong>Approvals are a feature.</strong> Request Review means work sometimes waits for a tap. That pause is what stops an agent publishing, spending or deleting on its own.</li>
+<li><strong>Browser control can break.</strong> Sites change, logins expire, verification prompts appear. When it breaks, the head should say so plainly instead of pretending.</li>
+<li><strong>Accounts have limits and costs.</strong> Extra desks mean extra accounts/plans. Start with one head; add lanes only when the queue proves you need them.</li>
+<li><strong>Never share passwords in chat.</strong> Not with an agent, not in a prompt, not in a file. Use secure sign-in flows.</li>
+<li><strong>Client data stays fenced.</strong> Name the one workspace agents may touch. Everything else is read-nothing, touch-nothing, unless you name it.</li>
+</ul></div>
+
+<p><strong>You can build this team too.</strong> Start tonight with one head manager and one real order — add the other desks when the queue proves you need them.</p>
+<p>Want the systems this team builds? <a href="/system/">Get the free 16-prompt Portfolio + Private CRM system</a> — no email needed. Questions: <a href="mailto:hello@buildwithsaqib.me">hello@buildwithsaqib.me</a></p>
+<p>Everything here is free — no paywall, no email gate. Support it free: <a href="https://www.instagram.com/buildwithsaqib.setups/">follow @buildwithsaqib.setups</a>, save this post, share it with one builder. A coffee tip jar is coming soon.</p>
+</div></main><footer><div class="wrap"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="2" y="2" width="44" height="44" rx="11" fill="#12263f" stroke="#c6a15b" stroke-width="2"/><path d="M16 36V12h8a6 6 0 0 1 0 12h-8m0 0h10a6 6 0 0 1 0 12H16" fill="none" stroke="#e8d5a8" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>© 2026 Saqib Ali · Vienna · <a href="https://www.buildwithsaqib.me">buildwithsaqib.me</a> · <a href="/">All setups</a></span></div></footer>
+</body></html>
